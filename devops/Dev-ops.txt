@@ -1,0 +1,73 @@
+Git- Distributed versioining system
+
+Git manages who has saved the changes to code.
+
+medium.com
+
+meet up
+
+stages :
+*****************************************************************************
+Initial(working directory) -->stage -->local repo -->remote repo(external repo).
+
+to check .git file is there (to check if its git file)
+
+
+git init 
+-------------------------------------
+git config --global --list 
+
+git config --global user.emal ""
+git cofig --gloal user.name ""
+
+to Unset:  git config 
+
+Moving to staging are and removing
+-----------------------------------
+git add index.html/git add . (to add all files in current directory)
+git rm --cached index.html
+
+commit file 
+----------------------------------
+git commit -m "Initial commit"
+
+git log
+git log oneline (to display only one line)
+git log  -p (display differnece in all commits)
+git diff (will show diff stages file modified in working dir)
+
+Git REMOTE:
+---------------------
+git remote add origin https://github.com/kavya-HSK/Newrepo.git
+
+password for 'https://kavya-HSK@github.com':
+
+______________________________________________________________________________________________
+
+Docker :
+
+pull images from docker-hub
+
+docker run (pull image +run)
+docker pull image (it will just pull from docker hub)
+
+docker run -it --name ubuntu ubuntu
+
+-it (interactive tty)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
